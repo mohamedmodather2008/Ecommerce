@@ -1,0 +1,6 @@
+@Ecommerce_HostAddress = http://localhost:5152
+
+GET {{Ecommerce_HostAddress}}/swagger/
+Accept: application/json
+
+###
